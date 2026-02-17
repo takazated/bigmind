@@ -1,0 +1,7 @@
+{
+  "name": "Big Mind Edu",
+  "description": "A sophisticated educational platform for students to apply for technical courses, featuring AI-driven application analysis, glassmorphic design, and administrative communication.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
